@@ -1,0 +1,19 @@
+# Демо-стенд на Render (бесплатный тариф): New → Blueprint → выбрать этот репозиторий.
+# Данные заказчика не хранятся в репозитории: при старте стенд скачивает выгрузку
+# по публичной ссылке организаторов хакатона и загружает её в SQLite.
+# Бесплатный сервис засыпает через 15 минут без запросов, первое открытие — около минуты.
+services:
+  - type: web
+    name: bovipass
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEMO_USERS
+        value: "1"
+      - key: REFERENCE_DATE
+        value: auto
+      - key: SEED_XLSX_URL
+        value: https://drive.usercontent.google.com/download?id=19lOWk1jO-AmbXYkMWYss2VHPZbGN3t7T&export=download&confirm=t

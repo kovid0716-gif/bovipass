@@ -1,0 +1,18 @@
+# данные заказчика и локальные базы — не публикуются
+data/*.xlsx
+*.db
+*.db-shm
+*.db-wal
+backend/.secret_key
+.env
+# окружения и сборка
+backend/.venv/
+**/__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.claude/
+
+# архивы для команды
+*.zip

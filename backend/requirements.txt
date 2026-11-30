@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn[standard]>=0.32
+sqlalchemy>=2.0.36
+pydantic>=2.9
+openpyxl>=3.1.5
+rapidfuzz>=3.10
+pyjwt>=2.9
+python-multipart>=0.0.12
+anthropic>=1.0
